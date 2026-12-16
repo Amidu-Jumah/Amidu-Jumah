@@ -12,7 +12,7 @@ I also bring 9 years of operations-management experience, which helps me connect
 
 - **Languages & analysis:** Python, SQL
 - **Libraries:** pandas, Matplotlib, Seaborn, pyodbc
-- **Tools:** - Excel, Power BI, SQL Server, SSMS, Jupyter Notebook, Git and GitHub
+- **Tools:**- Excel, Power BI, SQL Server, SSMS, Jupyter Notebook, Git and GitHub
 - **Focus:** Data analytics, business intelligence, data visualization, and data science
 
 ## Featured Projects
